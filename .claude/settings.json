@@ -1,0 +1,45 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//home/sena/.cache/**)",
+      "Bash(node -e \"try{console.log\\('puppeteer', require.resolve\\('puppeteer'\\)\\)}catch\\(e\\){console.log\\('no puppeteer'\\)}\")",
+      "Bash(npm ls *)",
+      "Bash(python3 -c \"import PIL; print\\('PIL', PIL.__version__\\)\")",
+      "Bash(python3 -)",
+      "Bash(google-chrome --headless=new --disable-gpu --use-angle=swiftshader --enable-unsafe-swiftshader --hide-scrollbars --window-size=1600,900 --virtual-time-budget=12000 --screenshot=/tmp/claude-1000/-home-sena-projects-fov/e020b09e-32e7-401b-a843-db24762d4522/scratchpad/chk.png --user-data-dir=/tmp/claude-1000/-home-sena-projects-fov/e020b09e-32e7-401b-a843-db24762d4522/scratchpad/chrome-profile http://localhost:5199/)",
+      "Bash(google-chrome --headless=old --disable-gpu --use-angle=swiftshader --enable-unsafe-swiftshader --hide-scrollbars --window-size=1600,987 --virtual-time-budget=15000 --screenshot=/tmp/claude-1000/-home-sena-projects-fov/e020b09e-32e7-401b-a843-db24762d4522/scratchpad/fixed.png --user-data-dir=/tmp/claude-1000/-home-sena-projects-fov/e020b09e-32e7-401b-a843-db24762d4522/scratchpad/chrome-profile2 http://localhost:5199/)",
+      "Bash(google-chrome --headless=old --disable-gpu --use-angle=swiftshader --enable-unsafe-swiftshader --hide-scrollbars --window-size=1600,900 --virtual-time-budget=15000 --screenshot=/tmp/claude-1000/-home-sena-projects-fov/e020b09e-32e7-401b-a843-db24762d4522/scratchpad/fix2.png --user-data-dir=/tmp/claude-1000/-home-sena-projects-fov/e020b09e-32e7-401b-a843-db24762d4522/scratchpad/chrome-profile2 http://localhost:5199/)",
+      "Bash(google-chrome --headless=old --disable-gpu --use-angle=swiftshader --enable-unsafe-swiftshader --hide-scrollbars --window-size=1600,900 --virtual-time-budget=15000 --screenshot=/tmp/claude-1000/-home-sena-projects-fov/e020b09e-32e7-401b-a843-db24762d4522/scratchpad/pinned.png --user-data-dir=/tmp/claude-1000/-home-sena-projects-fov/e020b09e-32e7-401b-a843-db24762d4522/scratchpad/chrome-profile2 http://localhost:5199/)",
+      "Bash(python3 -c ' *)",
+      "Bash(google-chrome --headless=old --disable-gpu --use-angle=swiftshader --enable-unsafe-swiftshader --hide-scrollbars --window-size=1600,900 --virtual-time-budget=15000 --screenshot=/tmp/claude-1000/-home-sena-projects-fov/e020b09e-32e7-401b-a843-db24762d4522/scratchpad/empty.png --user-data-dir=/tmp/claude-1000/-home-sena-projects-fov/e020b09e-32e7-401b-a843-db24762d4522/scratchpad/fresh1 http://localhost:5199/)",
+      "Bash(git commit -q -m ' *)",
+      "Bash(google-chrome --headless=old --disable-gpu --use-angle=swiftshader --enable-unsafe-swiftshader --hide-scrollbars --window-size=1600,900 --virtual-time-budget=15000 --screenshot=/tmp/claude-1000/-home-sena-projects-fov/e020b09e-32e7-401b-a843-db24762d4522/scratchpad/p4.png --user-data-dir=/tmp/claude-1000/-home-sena-projects-fov/e020b09e-32e7-401b-a843-db24762d4522/scratchpad/fresh2 http://localhost:5199/)",
+      "Bash(google-chrome --headless=old --disable-gpu --use-angle=swiftshader --enable-unsafe-swiftshader --hide-scrollbars --window-size=1600,1500 --virtual-time-budget=18000 --screenshot=/tmp/claude-1000/-home-sena-projects-fov/e020b09e-32e7-401b-a843-db24762d4522/scratchpad/final2.png --user-data-dir=/tmp/claude-1000/-home-sena-projects-fov/e020b09e-32e7-401b-a843-db24762d4522/scratchpad/fresh6 http://localhost:5199/)",
+      "Bash(pkill -f \"vite --port 5199\")",
+      "Bash(npx vite *)",
+      "Bash(curl -sf http://localhost:5173/)",
+      "Bash(break)",
+      "Bash(curl -s -o /dev/null -w \"http %{http_code}\\\\n\" http://localhost:5173/)",
+      "Bash(npm test *)",
+      "Bash(sed -n '/export interface DisplayOptions/,/^}/p' src/store/useStore.ts)",
+      "Bash(sed -n '/export const DEFAULT_DISPLAY/,/^};/p' src/store/useStore.ts)",
+      "Bash(echo \"=== PALETTE ===\"; sed -n '/PALETTE/,/^};/p' src/theme.ts | head -40; echo; echo \"=== prefs persistence ===\"; grep -n \"prefs\\\\|PREFS\\\\|display\" src/store/persist.ts | head -20)",
+      "Bash(google-chrome --headless=old --disable-gpu --use-angle=swiftshader --enable-unsafe-swiftshader --hide-scrollbars --window-size=1600,900 --virtual-time-budget=15000 --screenshot=/tmp/claude-1000/-home-sena-projects-fov/e020b09e-32e7-401b-a843-db24762d4522/scratchpad/clip.png --user-data-dir=/tmp/claude-1000/-home-sena-projects-fov/e020b09e-32e7-401b-a843-db24762d4522/scratchpad/mp_clip http://localhost:5173/)",
+      "Bash(grep -n \"PaneLabel\\\\|viewportRects\\\\|VIEW_NAMES.map\\\\|rects\\\\.\\\\|function Pane\\\\|<Canvas\\\\|Box$\" src/scene/Stage.tsx)",
+      "Bash(google-chrome --headless=old --disable-gpu --use-angle=swiftshader --enable-unsafe-swiftshader --hide-scrollbars --window-size=1600,900 --virtual-time-budget=16000 --screenshot=/tmp/claude-1000/-home-sena-projects-fov/e020b09e-32e7-401b-a843-db24762d4522/scratchpad/pin_top.png --user-data-dir=/tmp/claude-1000/-home-sena-projects-fov/e020b09e-32e7-401b-a843-db24762d4522/scratchpad/pt http://localhost:5173/?max=TOP)",
+      "Bash(git commit *)",
+      "Bash(git mv *)",
+      "Bash(rm -f *)",
+      "Bash(google-chrome --headless=old --disable-gpu --use-angle=swiftshader --enable-unsafe-swiftshader --hide-scrollbars --window-size=1600,900 --virtual-time-budget=25000 --screenshot=/tmp/claude-1000/-home-sena-projects-fov/e020b09e-32e7-401b-a843-db24762d4522/scratchpad/h7.png --user-data-dir=/tmp/claude-1000/-home-sena-projects-fov/e020b09e-32e7-401b-a843-db24762d4522/scratchpad/h7 http://localhost:5173/)",
+      "Bash(google-chrome --headless=old --disable-gpu --use-angle=swiftshader --enable-unsafe-swiftshader --hide-scrollbars --window-size=1600,1000 --virtual-time-budget=25000 --screenshot=/tmp/claude-1000/-home-sena-projects-fov/e020b09e-32e7-401b-a843-db24762d4522/scratchpad/t1.png --user-data-dir=/tmp/claude-1000/-home-sena-projects-fov/e020b09e-32e7-401b-a843-db24762d4522/scratchpad/t1 http://localhost:5173/)",
+      "Bash(rm -rf dist && npm run build 2>&1 | tail -16)",
+      "Bash(curl -s -o /dev/null -w \"preview HTTP %{http_code}\\\\n\" http://localhost:4173/)",
+      "Bash(git restore *)",
+      "Bash(git commit -q -m 'chore: allowlist the build and preview commands this session used *)"
+    ],
+    "additionalDirectories": [
+      "/home/sena/projects/fov/src",
+      "/home/sena/projects/fov/dist"
+    ]
+  }
+}

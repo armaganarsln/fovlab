@@ -1,0 +1,17 @@
+# How this site is built, kept with the code rather than only in a dashboard.
+#
+# The settings typed into Netlify's UI live in Netlify's account. Here they travel with the
+# repository: anyone who forks it, and any site rebuilt from scratch after this one is deleted,
+# gets the same build without somebody remembering what was clicked.
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  # Pinned, because the alternative is a version that changes underneath the project.
+  #
+  # Netlify raises its default as new releases land, and a build that has worked for months can
+  # then fail — or, worse, succeed differently — on a day nobody touched the code. Vite 5 wants
+  # 18 or 20 and up; 20 is the long-term release this is known to build on.
+  NODE_VERSION = "20"

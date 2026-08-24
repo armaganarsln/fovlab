@@ -1,0 +1,377 @@
+{
+  "_note": "Every entry must have a real datasheet behind it. The generic-* entries are definitional, not products, so they are verified by construction. Never add a product entry with invented numbers. Three conventions govern what goes in the fields, because a datasheet does not always hand over one number per field. RANGE: always the 10% reflectivity figure, and where a datasheet gives a better one for some channels only, the figure that holds across the whole stated FOV -- drawing the full fan at the middle channels' reach would overstate the edges. VFOV + VFOVOFFSET: a vertical field quoted as an interval becomes a span and a centre, so '-25 to +15' is 40 centred at -5. CAMERA VFOV: no camera datasheet states one, so it is derived from the stated resolution and pixel pitch -- 2*atan((h/w)*tan(hfov/2)) rectilinear, hfov*(h/w) past 150 deg where the lens is a fisheye. CAMERA RANGE: a camera has no datasheet range at all, so it comes from this tool's own camera curve (see defaultCameraRange). An ROI is a denser band inside the main field, not extra coverage; it is offered as its own entry so it can be placed, and the plain entry is the one that describes what the sensor sees.",
+  "_isx031": "The sensing-world-isx031-* entries are test fixtures, not shippable data. Only hfov is a real figure, supplied by the user: 60, 120 and 190 degrees for the three lens options. vfov and range are identical placeholders across all three variants precisely so they cannot be mistaken for per-lens data \u2014 replace them from the datasheet, add datasheetUrl, then set verified to true. The 190 degree entry is drawn at 190: past 180 the field is swept by angle rather than projected onto an image rectangle, per 03-geometry.md.",
+  "version": 1,
+  "specs": [
+    {
+      "id": "generic-surround-camera-120",
+      "kind": "camera",
+      "manufacturer": "Generic",
+      "model": "Surround camera 120\u00b0",
+      "hfov": 120,
+      "vfov": 90,
+      "range": 15,
+      "verified": true
+    },
+    {
+      "id": "generic-front-camera-60",
+      "kind": "camera",
+      "manufacturer": "Generic",
+      "model": "Forward camera 60\u00b0",
+      "hfov": 60,
+      "vfov": 34,
+      "range": 150,
+      "verified": true
+    },
+    {
+      "id": "generic-corner-radar",
+      "kind": "radar",
+      "manufacturer": "Generic",
+      "model": "Corner radar",
+      "hfov": 150,
+      "vfov": 20,
+      "range": 80,
+      "verified": true
+    },
+    {
+      "id": "generic-spinning-lidar",
+      "kind": "lidar",
+      "manufacturer": "Generic",
+      "model": "Roof lidar 360\u00b0",
+      "hfov": 360,
+      "vfov": 40,
+      "range": 100,
+      "verified": true
+    },
+    {
+      "id": "neousys-ac-imx490-h30",
+      "kind": "camera",
+      "manufacturer": "Neousys Technology",
+      "model": "AC-IMX490-H30",
+      "hfov": 30.0,
+      "vfov": 19.6,
+      "range": 20,
+      "resolution": {
+        "h": 2880,
+        "v": 1860
+      },
+      "datasheetUrl": "https://neousys-web-bucket.s3.us-west-1.amazonaws.com/datasheet/ac-imx490_datasheet.pdf",
+      "verified": true
+    },
+    {
+      "id": "neousys-ac-imx490-h60",
+      "kind": "camera",
+      "manufacturer": "Neousys Technology",
+      "model": "AC-IMX490-H60",
+      "hfov": 62.5,
+      "vfov": 42.8,
+      "range": 15,
+      "resolution": {
+        "h": 2880,
+        "v": 1860
+      },
+      "datasheetUrl": "https://neousys-web-bucket.s3.us-west-1.amazonaws.com/datasheet/ac-imx490_datasheet.pdf",
+      "verified": true
+    },
+    {
+      "id": "neousys-ac-imx490-h120",
+      "kind": "camera",
+      "manufacturer": "Neousys Technology",
+      "model": "AC-IMX490-H120",
+      "hfov": 120.0,
+      "vfov": 96.4,
+      "range": 10,
+      "resolution": {
+        "h": 2880,
+        "v": 1860
+      },
+      "datasheetUrl": "https://neousys-web-bucket.s3.us-west-1.amazonaws.com/datasheet/ac-imx490_datasheet.pdf",
+      "verified": true
+    },
+    {
+      "id": "neousys-ac-imx390-h60",
+      "kind": "camera",
+      "manufacturer": "Neousys Technology",
+      "model": "AC-IMX390-H60",
+      "hfov": 63.9,
+      "vfov": 38.7,
+      "range": 15,
+      "resolution": {
+        "h": 1920,
+        "v": 1080
+      },
+      "datasheetUrl": "https://neousys-web-bucket.s3.us-west-1.amazonaws.com/datasheet/ac-imx390_datasheet.pdf",
+      "verified": true
+    },
+    {
+      "id": "neousys-ac-imx390-h120",
+      "kind": "camera",
+      "manufacturer": "Neousys Technology",
+      "model": "AC-IMX390-H120",
+      "hfov": 120.6,
+      "vfov": 89.2,
+      "range": 10,
+      "resolution": {
+        "h": 1920,
+        "v": 1080
+      },
+      "datasheetUrl": "https://neousys-web-bucket.s3.us-west-1.amazonaws.com/datasheet/ac-imx390_datasheet.pdf",
+      "verified": true
+    },
+    {
+      "id": "neousys-ac-imx390-h190",
+      "kind": "camera",
+      "manufacturer": "Neousys Technology",
+      "model": "AC-IMX390-H190",
+      "hfov": 186.0,
+      "vfov": 104.6,
+      "range": 5,
+      "resolution": {
+        "h": 1920,
+        "v": 1080
+      },
+      "datasheetUrl": "https://neousys-web-bucket.s3.us-west-1.amazonaws.com/datasheet/ac-imx390_datasheet.pdf",
+      "verified": true
+    },
+    {
+      "id": "neousys-ac-isx031-h60",
+      "kind": "camera",
+      "manufacturer": "Neousys Technology",
+      "model": "AC-ISX031-H60",
+      "hfov": 63.9,
+      "vfov": 53.0,
+      "range": 15,
+      "resolution": {
+        "h": 1920,
+        "v": 1536
+      },
+      "datasheetUrl": "https://neousys-web-bucket.s3.us-west-1.amazonaws.com/datasheet/ac-isx031_datasheet.pdf",
+      "verified": true
+    },
+    {
+      "id": "neousys-ac-isx031-h120",
+      "kind": "camera",
+      "manufacturer": "Neousys Technology",
+      "model": "AC-ISX031-H120",
+      "hfov": 120.6,
+      "vfov": 109.0,
+      "range": 10,
+      "resolution": {
+        "h": 1920,
+        "v": 1536
+      },
+      "datasheetUrl": "https://neousys-web-bucket.s3.us-west-1.amazonaws.com/datasheet/ac-isx031_datasheet.pdf",
+      "verified": true
+    },
+    {
+      "id": "neousys-ac-isx031-h190",
+      "kind": "camera",
+      "manufacturer": "Neousys Technology",
+      "model": "AC-ISX031-H190",
+      "hfov": 195.9,
+      "vfov": 156.7,
+      "range": 5,
+      "resolution": {
+        "h": 1920,
+        "v": 1536
+      },
+      "datasheetUrl": "https://neousys-web-bucket.s3.us-west-1.amazonaws.com/datasheet/ac-isx031_datasheet.pdf",
+      "verified": true
+    },
+    {
+      "id": "seyond-robin-w",
+      "kind": "lidar",
+      "manufacturer": "Seyond",
+      "model": "Robin W",
+      "hfov": 120,
+      "vfov": 70,
+      "range": 70,
+      "datasheetUrl": "https://www.seyond.com/products/",
+      "verified": true
+    },
+    {
+      "id": "seyond-robin-e1x",
+      "kind": "lidar",
+      "manufacturer": "Seyond",
+      "model": "Robin E1X",
+      "hfov": 120,
+      "vfov": 20,
+      "range": 200,
+      "datasheetUrl": "https://www.seyond.com/products/",
+      "verified": true
+    },
+    {
+      "id": "seyond-falcon-k",
+      "kind": "lidar",
+      "manufacturer": "Seyond",
+      "model": "Falcon K",
+      "hfov": 120,
+      "vfov": 25,
+      "range": 250,
+      "datasheetUrl": "https://www.seyond.com/products/",
+      "verified": true
+    },
+    {
+      "id": "seyond-falcon-k-roi",
+      "kind": "lidar",
+      "manufacturer": "Seyond",
+      "model": "Falcon K ROI",
+      "hfov": 40,
+      "vfov": 4.8,
+      "range": 250,
+      "datasheetUrl": "https://www.seyond.com/products/",
+      "verified": true
+    },
+    {
+      "id": "hesai-ot128",
+      "kind": "lidar",
+      "manufacturer": "Hesai Technology",
+      "model": "OT128",
+      "hfov": 360,
+      "vfov": 40,
+      "range": 200,
+      "datasheetUrl": "https://www.hesaitech.com/product/ot128/",
+      "verified": true,
+      "vfovOffset": -5
+    },
+    {
+      "id": "hesai-qt128",
+      "kind": "lidar",
+      "manufacturer": "Hesai Technology",
+      "model": "QT128",
+      "hfov": 360,
+      "vfov": 105.2,
+      "range": 15,
+      "datasheetUrl": "https://www.hesaitech.com/product/qt128/",
+      "verified": true
+    },
+    {
+      "id": "hesai-xt32m",
+      "kind": "lidar",
+      "manufacturer": "Hesai Technology",
+      "model": "XT32M",
+      "hfov": 360,
+      "vfov": 40.3,
+      "range": 80,
+      "datasheetUrl": "https://www.hesaitech.com/product/xt32/",
+      "verified": true,
+      "vfovOffset": -0.65
+    },
+    {
+      "id": "hesai-xt32",
+      "kind": "lidar",
+      "manufacturer": "Hesai Technology",
+      "model": "XT32",
+      "hfov": 360,
+      "vfov": 31,
+      "range": 50,
+      "datasheetUrl": "https://www.hesaitech.com/product/xt32/",
+      "verified": true,
+      "vfovOffset": -0.5
+    },
+    {
+      "id": "hesai-xt16",
+      "kind": "lidar",
+      "manufacturer": "Hesai Technology",
+      "model": "XT16",
+      "hfov": 360,
+      "vfov": 30,
+      "range": 50,
+      "datasheetUrl": "https://www.hesaitech.com/product/xt32/",
+      "verified": true
+    },
+    {
+      "id": "hesai-at128",
+      "kind": "lidar",
+      "manufacturer": "Hesai Technology",
+      "model": "AT128",
+      "hfov": 120,
+      "vfov": 25.4,
+      "range": 210,
+      "datasheetUrl": "https://www.hesaitech.com/product/at128/",
+      "verified": true,
+      "vfovOffset": 0.2
+    },
+    {
+      "id": "hesai-ft120",
+      "kind": "lidar",
+      "manufacturer": "Hesai Technology",
+      "model": "FT120",
+      "hfov": 100,
+      "vfov": 75,
+      "range": 22,
+      "datasheetUrl": "https://www2.hesaitech.com/product/ft120/",
+      "verified": true
+    },
+    {
+      "id": "hesai-jt16",
+      "kind": "lidar",
+      "manufacturer": "Hesai Technology",
+      "model": "JT16",
+      "hfov": 360,
+      "vfov": 40,
+      "range": 30,
+      "datasheetUrl": "https://www.hesaitech.com/product/jt16/",
+      "verified": true,
+      "vfovOffset": 20
+    },
+    {
+      "id": "hesai-atx",
+      "kind": "lidar",
+      "manufacturer": "Hesai Technology",
+      "model": "ATX",
+      "hfov": 120,
+      "vfov": 18.3,
+      "range": 200,
+      "datasheetUrl": "https://www.hesaitech.com/product/atx/",
+      "verified": true,
+      "vfovOffset": -3.25
+    },
+    {
+      "id": "hesai-atx-roi",
+      "kind": "lidar",
+      "manufacturer": "Hesai Technology",
+      "model": "ATX ROI",
+      "hfov": 120,
+      "vfov": 8.8,
+      "range": 200,
+      "datasheetUrl": "https://www.hesaitech.com/product/atx/",
+      "verified": true,
+      "vfovOffset": 0.3
+    },
+    {
+      "id": "hesai-ftx-h180",
+      "kind": "lidar",
+      "manufacturer": "Hesai Technology",
+      "model": "FTX-H180",
+      "hfov": 180,
+      "vfov": 140,
+      "range": 20,
+      "datasheetUrl": "https://www.hesaitech.com/product/ftx/",
+      "verified": true
+    },
+    {
+      "id": "hesai-ftx-h140",
+      "kind": "lidar",
+      "manufacturer": "Hesai Technology",
+      "model": "FTX-H140",
+      "hfov": 140,
+      "vfov": 105,
+      "range": 30,
+      "datasheetUrl": "https://www.hesaitech.com/product/ftx/",
+      "verified": true
+    },
+    {
+      "id": "hesai-jt128",
+      "kind": "lidar",
+      "manufacturer": "Hesai Technology",
+      "model": "JT128",
+      "hfov": 360,
+      "vfov": 93.5,
+      "range": 30,
+      "datasheetUrl": "https://www.hesaitech.com/product/jt128/",
+      "verified": true,
+      "vfovOffset": 43.25
+    }
+  ]
+}
